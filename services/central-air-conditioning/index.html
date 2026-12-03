@@ -126,6 +126,7 @@
 }
 </script>
 <!-- /build:head -->
+<link rel="preconnect" href="https://hvac-restorations-assistant-production.up.railway.app" crossorigin>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -201,6 +202,19 @@
   <div class="fbar"><span>© 2026 HVAC Restorations LLC</span><span>Norwich, Connecticut</span></div>
 </footer>
 
+<!--chat-->
+<div class="assist" data-api="https://hvac-restorations-assistant-production.up.railway.app" data-base="../../">
+  <button type="button" class="assist-fab" aria-controls="assist-panel" aria-expanded="false" aria-label="Ask HVAC Restorations a question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg><span>Ask HVAC Restorations</span></button>
+  <section class="assist-panel" id="assist-panel" role="dialog" aria-labelledby="assist-h" hidden>
+    <header class="assist-hd"><div><span class="label">(assistant)</span><h2 id="assist-h">Ask HVAC Restorations</h2><p>An AI assistant. It answers only from this website and the business&rsquo;s public profiles.</p></div><button type="button" class="assist-x" aria-label="Close chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
+    <div class="assist-log" aria-live="polite"></div>
+    <div class="assist-chips" aria-label="Suggested questions"></div>
+    <form class="assist-form"><label class="assist-sr" for="assist-q">Your question</label><textarea id="assist-q" rows="1" maxlength="1000" placeholder="Ask about your heating or cooling&hellip;" enterkeyhint="send"></textarea><button type="submit" aria-label="Send question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button></form>
+    <div class="assist-acts"><a class="call" href="tel:+18609128483">Call</a><a href="mailto:office@hvac-restorations.com">Email</a><a class="bk" href="../../book/">Book a visit</a></div>
+  </section>
+</div>
+<script src="../../assets/assist.js" defer></script>
+<!--/chat-->
 <script src="../../assets/site.js" defer></script>
 </body>
 </html>

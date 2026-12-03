@@ -253,3 +253,52 @@ footer{padding:60px 22px 30px;border-top:1px solid var(--line)}
   a:hover>.roll>.roll-t{transform:none!important}
   .hdr,.hdr .links,.faq .a,.faq .q i{transition-duration:.01s}
 }
+
+/* chat_pass.py: Ask HVAC Restorations (website chat) */
+.assist-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.assist-fab{position:fixed;right:25px;bottom:25px;z-index:46;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px 0 18px;border-radius:30px;border:1px solid rgba(255,255,255,.22);background:rgba(30,30,30,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:500 14px/1.15 var(--sw);letter-spacing:-.01em;white-space:nowrap;opacity:0;visibility:hidden;transform:translateY(20px);pointer-events:none;transition:opacity .8s var(--out),transform .8s var(--out),visibility 0s .8s}
+.assist-fab.show{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .8s var(--out),transform .8s var(--out)}
+.assist-fab svg{width:18px;height:18px;flex:none}
+.assist.open .assist-fab{opacity:0;visibility:hidden;pointer-events:none}
+.assist-panel{position:fixed;right:25px;bottom:25px;z-index:60;width:400px;height:min(640px,calc(100vh - 50px));background:var(--paper);border:1px solid rgba(9,9,9,.08);border-radius:16px;box-shadow:0 30px 80px rgba(9,9,9,.28);display:flex;flex-direction:column;overflow:hidden;color:var(--ink);font-family:var(--in)}
+.assist-panel[hidden]{display:none}
+.assist-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:22px 18px 18px 24px;border-bottom:1px solid var(--line)}
+.assist-hd>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.assist-hd h2{font:600 22px/1.1 var(--sw);letter-spacing:-.025em;text-transform:uppercase}
+.assist-hd p{font:500 13px/1.4 var(--in);color:var(--g666);margin-top:4px;max-width:270px}
+.assist-x{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.assist-x svg{width:18px;height:18px}
+.assist-log{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px 18px 8px;display:flex;flex-direction:column;gap:10px}
+.am{max-width:88%;padding:12px 16px;border-radius:16px;font:500 15px/1.5 var(--in);letter-spacing:-.01em;overflow-wrap:anywhere}
+.am p+p,.am p+ul,.am p+ol,.am ul+p,.am ol+p{margin-top:8px}
+.am ul,.am ol{padding-left:18px}.am li+li{margin-top:4px}
+.am b{font-weight:600}
+.am a{text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.am.bot{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.am.user{align-self:flex-end;background:var(--ink);color:#fff;border-top-right-radius:4px}
+.am .dots{display:inline-flex;gap:4px;padding:6px 0}.am .dots i{width:6px;height:6px;border-radius:50%;background:var(--ink);opacity:.3;animation:amDot 1s steps(8) infinite}
+.am .dots i:nth-child(2){animation-delay:.15s}.am .dots i:nth-child(3){animation-delay:.3s}
+@keyframes amDot{0%,100%{opacity:.25}50%{opacity:.9}}
+.assist-chips{display:flex;flex-direction:column;padding:0 20px 10px}
+.assist-chips[hidden]{display:none}
+.assist-chips button{text-align:left;min-height:42px;padding:10px 4px;border-top:1px solid var(--line);font:500 15px/1.3 var(--sw);letter-spacing:-.01em;color:var(--ink)}
+.assist-chips button:last-child{border-bottom:1px solid var(--line)}
+@media (hover:hover){.assist-chips button:hover{color:var(--g666)}}
+.assist-form{display:flex;align-items:flex-end;gap:8px;margin:0 16px;padding:6px 6px 6px 18px;border:1px solid var(--line);border-radius:26px;background:#fff}
+.assist-form:focus-within{border-color:var(--ink)}
+.assist-form textarea{flex:1;min-width:0;border:0;outline:0;resize:none;font:500 16px/22px var(--in);letter-spacing:-.01em;color:var(--ink);background:none;padding:9px 0;max-height:120px}
+.assist-form textarea::placeholder{color:var(--g999)}
+.assist-form button{width:40px;height:40px;flex:none;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:opacity .2s}
+.assist-form button svg{width:18px;height:18px}
+.assist-form.busy button{opacity:.35;pointer-events:none}
+.assist-acts{display:flex;gap:8px;padding:12px 16px 16px;justify-content:center}
+.assist-acts a{display:inline-flex;align-items:center;height:38px;padding:0 20px;border-radius:30px;border:1px solid var(--line);font:500 14px/1.15 var(--sw);letter-spacing:-.01em;white-space:nowrap}
+.assist-acts a.call{background:rgba(230,225,216,.88);border-color:transparent}
+.assist-acts a.bk{background:rgba(30,30,30,.86);color:#fff;border-color:transparent}
+@media (max-width:809.98px){
+  .assist-fab{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:52px;height:52px;padding:0;justify-content:center;border-radius:50%}
+  .assist-fab span{display:none}
+  .assist-fab svg{width:22px;height:22px}
+  .assist-panel{inset:0;right:0;bottom:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+  body.assist-on{overflow:hidden}
+}
