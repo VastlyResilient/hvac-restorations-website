@@ -1,0 +1,41 @@
+# HVAC Restorations LLC
+
+Residential heating and cooling contractor in Norwich, Connecticut. Owner-operated by one person: Gary Weimann II.
+
+## Contact
+- Business name: HVAC Restorations LLC
+- Owner: Gary Weimann II
+- Address: 104 Browning Rd, Norwich, CT 06360
+- Phone: (860) 912-8483
+- Email: office@hvac-restorations.com
+- Hours: listed on Google as open 24 hours
+
+## Background
+- Connecticut LLC registered December 13, 2024
+- BBB Accredited Business since June 23, 2025 (BBB rating A-)
+- Customers: residential
+
+## What he works on
+- Oil tank replacement: https://vastlyresilient.github.io/hvac-restorations-website/services/oil-tank-replacement/
+- Oil boiler and burner repair: https://vastlyresilient.github.io/hvac-restorations-website/services/oil-boiler-and-burner-repair/
+- Oil tune-up and cleaning: https://vastlyresilient.github.io/hvac-restorations-website/services/oil-tune-up-and-cleaning/
+- Gas and electric furnace repair: https://vastlyresilient.github.io/hvac-restorations-website/services/gas-and-electric-furnace-repair/
+- Central air conditioning repair, coil replacement and tune-ups: https://vastlyresilient.github.io/hvac-restorations-website/services/central-air-conditioning/
+- Mini-split replacement and heat pump service: https://vastlyresilient.github.io/hvac-restorations-website/services/mini-splits-and-heat-pumps/
+- Water heater service: https://vastlyresilient.github.io/hvac-restorations-website/services/water-heaters/
+
+## Ratings (read on December 2, 2026)
+- Google: 4.9 from 43 reviews
+- BBB: 5 out of 5 from 3 customer reviews
+- Yelp: 5.0 from 2 reviews
+- Angi: 5.0 from 4 verified reviews
+
+## Not published
+Prices, a list of towns served, brands and response times are not published. For any of these, call (860) 912-8483.
+
+## Pages
+- Home: https://vastlyresilient.github.io/hvac-restorations-website/
+- Services: https://vastlyresilient.github.io/hvac-restorations-website/services/
+- About: https://vastlyresilient.github.io/hvac-restorations-website/about/
+- Reviews: https://vastlyresilient.github.io/hvac-restorations-website/reviews/
+- Contact: https://vastlyresilient.github.io/hvac-restorations-website/contact/
