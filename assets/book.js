@@ -84,7 +84,7 @@
     if (at < 4) return go(at + 1);
     // "book": demo only, nothing leaves the page
     steps.forEach(s => s.hidden = true); f.querySelector('.bk-nav').hidden = true; f.querySelector('.bk-steps').hidden = true; done.hidden = false;
-    done.querySelector('.bk-when').textContent = `${sum('need').textContent} · ${sum('time').textContent}`; done.focus();
+    done.querySelector('.bk-when').textContent = `${sum('need').textContent} · ${sum('time').textContent}`; done.focus({ preventScroll: true });
     f.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   back.addEventListener('click', () => go(Math.max(0, at - 1)));
   f.addEventListener('submit', e => e.preventDefault());
